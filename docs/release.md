@@ -19,6 +19,7 @@ ctest --test-dir build
    - `plugin.json`
    - `bright.exe`
    - `README.md`
+   - `README.en.md`
    - `LICENSE`
 3. 计算 SHA-256：`Get-FileHash dist\ra9fael.bright-<ver>.wsplugin`
 
